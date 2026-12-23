@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-disease-risk-prediction"
+version = "1.0.0"
+description = "Educational AI-Based Disease Risk Prediction System for Heart Disease, Diabetes, and Breast Cancer."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
